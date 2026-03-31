@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Cadastro de Usuário</h2>
+        <form action="php/cadastro.php" method="POST" enctype="multipart/form-data">
+            <p><label>Nome:</label>
+                <input type="text" name="nome" required>
+            </p>
+            <p><label>RM:</label>
+                <input type="text" name="rm" required>
+            </p>
+            <p><label>Senha:</label>
+                <input type="password" name="senha" required>
+            </p>
+
+            <label>Curso:</label>
+            <select name="curso" required>
+                <option value="">Selecione</option>
+                <option value="Informatica para Internet">Informática para Internet</option>
+                <option value="ADM">Administração</option>
+                <option value="Meio Ambiente">Meio Ambiente</option>
+            </select>
+
+            <label>Ano:</label>
+            <select name="ano" required>
+                <option value="">Selecione</option>
+                <option value="1">1º Ano</option>
+                <option value="2">2º Ano</option>
+                <option value="3">3º Ano</option>
+            </select>
+
+            <p><input type="file" name="foto" accept="image/*" required></p>
+
+            <p><button type="submit">Cadastrar</button></p> <br>
+            <p>Já possuo <a href="index.html">Login</a></p>
+        </form>
+    </div>
+</body>
+</html>
